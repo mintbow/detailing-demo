@@ -1,0 +1,29 @@
+{
+  "name": "Garage Black — онлайн-запись",
+  "short_name": "Garage Black",
+  "start_url": "../?studio=dark",
+  "scope": "../",
+  "display": "standalone",
+  "background_color": "#19191b",
+  "theme_color": "#ff9f0a",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "../icons/dark-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "../icons/dark-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "../icons/dark-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "id": "./?studio=dark"
+}

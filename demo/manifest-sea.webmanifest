@@ -1,0 +1,29 @@
+{
+  "name": "Sea Car Wash & Detailing — онлайн-запись",
+  "short_name": "Sea Car Wash &",
+  "start_url": "../?studio=sea",
+  "scope": "../",
+  "display": "standalone",
+  "background_color": "#19191b",
+  "theme_color": "#0a84ff",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "../icons/sea-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "../icons/sea-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "../icons/sea-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "id": "./?studio=sea"
+}

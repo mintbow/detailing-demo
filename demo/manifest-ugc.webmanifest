@@ -1,0 +1,29 @@
+{
+  "name": "UGC Detailing — онлайн-запись",
+  "short_name": "UGC Detailing",
+  "start_url": "../?studio=ugc",
+  "scope": "../",
+  "display": "standalone",
+  "background_color": "#19191b",
+  "theme_color": "#d4a017",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "../icons/ugc-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "../icons/ugc-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "../icons/ugc-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "id": "./?studio=ugc"
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Мойкер — мойка и детейлинг — онлайн-запись",
+  "short_name": "Мойкер",
+  "start_url": "../?studio=moyker",
+  "scope": "../",
+  "display": "standalone",
+  "background_color": "#19191b",
+  "theme_color": "#e8442e",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "../icons/moyker-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "../icons/moyker-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "../icons/moyker-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "id": "./?studio=moyker"
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Luxertonrussia — онлайн-запись",
+  "short_name": "Luxertonrussia",
+  "start_url": "../?studio=luxerton",
+  "scope": "../",
+  "display": "standalone",
+  "background_color": "#19191b",
+  "theme_color": "#0a84ff",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "../icons/luxerton-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "../icons/luxerton-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "../icons/luxerton-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "id": "./?studio=luxerton"
+}

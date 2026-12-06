@@ -1,0 +1,29 @@
+{
+  "name": "Студия Detail66 — онлайн-запись",
+  "short_name": "Студия Detail6",
+  "start_url": "../?studio=detail66",
+  "scope": "../",
+  "display": "standalone",
+  "background_color": "#19191b",
+  "theme_color": "#0a84ff",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "../icons/detail66-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "../icons/detail66-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "../icons/detail66-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "id": "./?studio=detail66"
+}

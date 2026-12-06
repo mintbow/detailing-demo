@@ -1,0 +1,29 @@
+{
+  "name": "Крафт-Детейл — онлайн-запись",
+  "short_name": "Крафт-Детейл",
+  "start_url": "../?studio=craft-detail",
+  "scope": "../",
+  "display": "standalone",
+  "background_color": "#19191b",
+  "theme_color": "#f5c518",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "../icons/craft-detail-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "../icons/craft-detail-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "../icons/craft-detail-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "id": "./?studio=craft-detail"
+}
