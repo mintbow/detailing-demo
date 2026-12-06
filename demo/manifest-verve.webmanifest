@@ -1,5 +1,5 @@
 {
-  "name": "Verve-detail — онлайн-запись",
+  "name": "Verve-detail",
   "short_name": "Verve-detail",
   "start_url": "../?studio=verve",
   "scope": "../",

@@ -1,5 +1,5 @@
 {
-  "name": "Обнови салон — онлайн-запись",
+  "name": "Обнови салон",
   "short_name": "Обнови салон",
   "start_url": "../?studio=obnovi-salon",
   "scope": "../",

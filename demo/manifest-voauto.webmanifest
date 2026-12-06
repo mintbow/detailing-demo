@@ -1,5 +1,5 @@
 {
-  "name": "ВоАвто — онлайн-запись",
+  "name": "ВоАвто",
   "short_name": "ВоАвто",
   "start_url": "../?studio=voauto",
   "scope": "../",

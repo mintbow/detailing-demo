@@ -1,5 +1,5 @@
 {
-  "name": "Мойка Сервис — онлайн-запись",
+  "name": "Мойка Сервис",
   "short_name": "Мойка Сервис",
   "start_url": "../?studio=moyka-servis",
   "scope": "../",

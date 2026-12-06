@@ -1,5 +1,5 @@
 {
-  "name": "Art-Lab — онлайн-запись",
+  "name": "Art-Lab",
   "short_name": "Art-Lab",
   "start_url": "../?studio=artlab",
   "scope": "../",
