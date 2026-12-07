@@ -1,0 +1,29 @@
+{
+  "name": "МосМойка — автомойка и детейлинг",
+  "short_name": "МосМойка",
+  "start_url": "../?studio=mosmoyka",
+  "scope": "../",
+  "display": "standalone",
+  "background_color": "#19191b",
+  "theme_color": "#4a4a52",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "../icons/mosmoyka-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "../icons/mosmoyka-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "../icons/mosmoyka-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "id": "./?studio=mosmoyka"
+}
