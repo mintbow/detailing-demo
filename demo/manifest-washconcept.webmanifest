@@ -1,0 +1,29 @@
+{
+  "name": "Wash Concept — автомойка и детейлинг",
+  "short_name": "Wash Concept",
+  "start_url": "../?studio=washconcept",
+  "scope": "../",
+  "display": "standalone",
+  "background_color": "#19191b",
+  "theme_color": "#e8552d",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "../icons/washconcept-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "../icons/washconcept-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "../icons/washconcept-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "id": "./?studio=washconcept"
+}
