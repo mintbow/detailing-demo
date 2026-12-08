@@ -1,0 +1,29 @@
+{
+  "name": "Я на Мойке!",
+  "short_name": "Я на Мойке!",
+  "start_url": "../?studio=ya-na-moyke",
+  "scope": "../",
+  "display": "standalone",
+  "background_color": "#19191b",
+  "theme_color": "#986860",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "../icons/ya-na-moyke-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "../icons/ya-na-moyke-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "../icons/ya-na-moyke-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "id": "./?studio=ya-na-moyke"
+}

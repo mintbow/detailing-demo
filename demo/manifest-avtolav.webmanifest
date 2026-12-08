@@ -1,0 +1,29 @@
+{
+  "name": "АвтоЛавер",
+  "short_name": "АвтоЛавер",
+  "start_url": "../?studio=avtolav",
+  "scope": "../",
+  "display": "standalone",
+  "background_color": "#19191b",
+  "theme_color": "#207098",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "../icons/avtolav-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "../icons/avtolav-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "../icons/avtolav-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "id": "./?studio=avtolav"
+}
