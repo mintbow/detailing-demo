@@ -1,0 +1,29 @@
+{
+  "name": "Мистер Детейлинг",
+  "short_name": "Мистер Детейли",
+  "start_url": "../?studio=mister-detailing",
+  "scope": "../",
+  "display": "standalone",
+  "background_color": "#19191b",
+  "theme_color": "#9e2338",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "../icons/mister-detailing-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "../icons/mister-detailing-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "../icons/mister-detailing-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "id": "./?studio=mister-detailing"
+}
