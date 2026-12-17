@@ -1,0 +1,29 @@
+{
+  "name": "Blackout",
+  "short_name": "Blackout",
+  "start_url": "../?studio=blackout",
+  "scope": "../",
+  "display": "standalone",
+  "background_color": "#19191b",
+  "theme_color": "#0a84ff",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "../icons/blackout-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "../icons/blackout-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "../icons/blackout-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "id": "./?studio=blackout"
+}
